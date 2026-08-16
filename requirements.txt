@@ -1,0 +1,14 @@
+# Core solver
+ortools>=9.10
+
+# Data handling & numerics
+pandas>=2.0
+numpy>=1.24
+
+# Visualization
+matplotlib>=3.7
+folium>=0.15
+
+# Notebooks (optional, for running the .ipynb files)
+jupyter>=1.0
+notebook>=7.0

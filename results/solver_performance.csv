@@ -1,0 +1,2 @@
+solver_status,objective_cost,solver_wall_time_ms,python_runtime_s,trips_per_vehicle,trip_slots,fleet_capacity,total_demand
+ROUTING_SUCCESS,853.42,30043,30.05,4,20,640,488

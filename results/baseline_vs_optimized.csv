@@ -1,0 +1,4 @@
+method,customers_served,all_served,total_distance_km,total_cost,fleet_utilization_pct,trips,physical_vehicles,Large_trips,Medium_trips,Small_trips,cost_saving_vs_this_%,distance_saving_vs_this_%
+Nearest Neighbor,100,True,679.02,1084.23,96.6,16,5,3,6,7,22.6,12.4
+Clarke-Wright,100,True,462.67,925.34,97.6,10,1,10,0,0,9.3,-28.6
+Optimized,100,True,595.12,839.67,99.6,15,4,4,3,8,0.0,0.0
